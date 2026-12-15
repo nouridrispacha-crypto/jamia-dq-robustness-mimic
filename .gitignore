@@ -1,0 +1,11 @@
+# Chemins propres a une machine : jamais publies.
+paths_local.py
+
+# Sorties
+__pycache__/
+*.pyc
+*.log
+logs/
+stats_results/
+results/
+data/
